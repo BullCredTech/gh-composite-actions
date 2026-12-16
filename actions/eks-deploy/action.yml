@@ -244,7 +244,7 @@ runs:
     - name: Build and push to ECR
       id: build
       if: ${{ inputs.skip-ecr-build != 'true' }}
-      uses: BullCredTech/gh-composite-actions/actions/build-push-ecr@main
+      uses: BullCredTech/gh-composite-actions/actions/build-push-ecr@e78aaad83ca4a97b5ef1c6f8c58e981362c32362 # main e78aaad (ENG-6)
       with:
         aws-region: ${{ inputs.aws-region }}
         aws-role-arn: ${{ inputs.aws-role-arn }}
